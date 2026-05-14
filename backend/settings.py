@@ -18,6 +18,7 @@ ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
     '.onrender.com',   # Render deployment
+    '.pythonanywhere.com', # PythonAnywhere deployment
     os.environ.get('RENDER_EXTERNAL_HOSTNAME', ''),
 ]
 
