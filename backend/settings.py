@@ -111,7 +111,7 @@ MEDIA_ROOT = BASE_DIR / 'media'
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
     'http://localhost:5174',
-    'https://bayaffo-studio.vercel.app',  # Update with your real Vercel URL after deployment
+    'https://bayaffo-frontend.vercel.app',  # Deployed Vercel URL
 ]
 CORS_ALLOW_ALL_ORIGINS = DEBUG   # Only allow all in development
 
